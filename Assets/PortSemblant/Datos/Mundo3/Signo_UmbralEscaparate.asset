@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_UmbralEscaparate
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: umbral-escaparate
+  familia: escaparate-pasaje
+  rasgo: "El reflejo ense\xF1a el bastidor oculto"
+  verbo: 2
+  verbosAdicionales: 
+  esUmbral: 1
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 2
+  frecuenciaMelodia: 440
+  elementos:
+  - id: parte-reflejo-trastienda
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-reflejo-bastidor
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-limpia-cristal
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: escaparate
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: 
+    idPersona: quien-limpia-cristal
+    idPaleta: escaparate
+    idVarianteVisual: quien-limpia-cristal
+    ladoApartarse: 0
+    alcanceZona: 4.5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.1, g: 0.56, b: 0.86, a: 1}
+    - {r: 0.98, g: 0.74, b: 0.12, a: 1}
+    - {r: 0.08, g: 0.66, b: 0.5, a: 1}
+    - {r: 0.98, g: 0.94, b: 0.82, a: 1}
+    pigmentoFigura: {r: 0.1, g: 0.56, b: 0.86, a: 1}
+  formas:
+  - id: marco-ampliado
+    icono: marco-ampliado
+  - id: telon
+    icono: telon
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas:
+  - parte-reflejo-trastienda
+  - parte-reflejo-bastidor
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_DesarrolloCarnaval
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: desarrollo-carnaval
+  familia: folleto-carnaval
+  rasgo: Pasos improvisados sin mirar el folleto
+  verbo: 4
+  verbosAdicionales: 02000000
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 0
+  requiereCosa: 1
+  tecnica: 4
+  frecuenciaMelodia: 493.88
+  elementos:
+  - id: parte-tambor
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-mascaras
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: pista-carnaval
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: comparsa-improvisa
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: carnaval-libre
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: pista-carnaval
+    idPersona: comparsa-improvisa
+    idPaleta: carnaval-libre
+    idVarianteVisual: comparsa-improvisa
+    ladoApartarse: -1
+    alcanceZona: 7
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.92, g: 0.34, b: 0.24, a: 1}
+    - {r: 0.16, g: 0.68, b: 0.72, a: 1}
+    - {r: 0.98, g: 0.82, b: 0.3, a: 1}
+    - {r: 0.82, g: 0.66, b: 0.52, a: 1}
+    pigmentoFigura: {r: 0.92, g: 0.34, b: 0.24, a: 1}
+  formas:
+  - id: plaza-canto
+    icono: plaza-canto
+  - id: hilo-abierto
+    icono: hilo-abierto
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas:
+  - parte-tambor
+  - parte-mascaras
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

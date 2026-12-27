@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_RelecturaCaja
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: relectura-sello-caja
+  familia: sello-mercancia
+  rasgo: "Sello de caja rele\xEDdo desde el mirador de la Ciudad Alta"
+  verbo: 3
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 1
+  requiereCosa: 1
+  tecnica: 3
+  frecuenciaMelodia: 587.33
+  elementos:
+  - id: caja-sellada-puerto
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: mundo-2
+    idSignoOrigen: desarrollo-cajas
+  - id: nombre-sello-francia
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: Produit de France
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: nombre-origen-isla
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: "Ca\xF1a y Sal"
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-sello-aduana
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-sello-aduana
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-sello-carga
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-sello-carga
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-anota-caja
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: caja-releida
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: caja-sellada-puerto
+    idPersona: quien-anota-caja
+    idPaleta: caja-releida
+    idVarianteVisual: caja-releida
+    ladoApartarse: 0
+    alcanceZona: 4.8
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.9, g: 0.18, b: 0.14, a: 1}
+    - {r: 0.06, g: 0.72, b: 0.56, a: 1}
+    - {r: 1, g: 0.76, b: 0.1, a: 1}
+    - {r: 0.96, g: 0.9, b: 0.78, a: 1}
+    pigmentoFigura: {r: 0.9, g: 0.18, b: 0.14, a: 1}
+  formas:
+  - id: saco
+    icono: saco
+  - id: dos-nombres
+    icono: dos-nombres
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa:
+  - nombre-sello-francia
+  - nombre-origen-isla
+  respaldos:
+  - idNombre: nombre-sello-francia
+    idPersona: respaldo-sello-aduana
+  - idNombre: nombre-origen-isla
+    idPersona: respaldo-sello-carga
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

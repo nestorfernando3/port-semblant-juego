@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_NombreCiudad
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: nombre-ciudad
+  familia: nombre-de-ciudad
+  rasgo: Dos nombres que conviven sin borrarse
+  verbo: 3
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 1
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 3
+  frecuenciaMelodia: 554.37
+  elementos:
+  - id: nombre-port-semblant
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: Port-Semblant
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: nombre-la-otra-orilla
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: La Otra Orilla
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-port-semblant
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-port-semblant
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-la-otra-orilla
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-la-otra-orilla
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-cuida-biblioteca
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: biblioteca
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-canta-plaza
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: plaza
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: 
+    idPersona: quien-cuida-biblioteca
+    idPaleta: biblioteca
+    idVarianteVisual: biblioteca
+    ladoApartarse: 0
+    alcanceZona: 6.6
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.82, g: 0.06, b: 0.18, a: 1}
+    - {r: 1, g: 0.76, b: 0.1, a: 1}
+    - {r: 0.1, g: 0.26, b: 0.86, a: 1}
+    - {r: 0.96, g: 0.9, b: 0.76, a: 1}
+    pigmentoFigura: {r: 0.82, g: 0.06, b: 0.18, a: 1}
+  - idCosa: 
+    idPersona: quien-canta-plaza
+    idPaleta: plaza
+    idVarianteVisual: plaza
+    ladoApartarse: 0
+    alcanceZona: 6.6
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 1, g: 0.34, b: 0.04, a: 1}
+    - {r: 0.95, g: 0.06, b: 0.56, a: 1}
+    - {r: 0.04, g: 0.82, b: 0.7, a: 1}
+    - {r: 0.97, g: 0.88, b: 0.74, a: 1}
+    pigmentoFigura: {r: 1, g: 0.34, b: 0.04, a: 1}
+  formas:
+  - id: dos-nombres
+    icono: dos-nombres
+  - id: plaza-canto
+    icono: plaza-canto
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa:
+  - nombre-port-semblant
+  - nombre-la-otra-orilla
+  respaldos:
+  - idNombre: nombre-port-semblant
+    idPersona: respaldo-port-semblant
+  - idNombre: nombre-la-otra-orilla
+    idPersona: respaldo-la-otra-orilla
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

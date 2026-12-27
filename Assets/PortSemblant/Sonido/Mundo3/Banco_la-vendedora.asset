@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_la-vendedora
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: la-vendedora
+  ordenMundo: 3
+  piezas:
+  - {fileID: 8300000, guid: 89319e2791c6e4856bf118d55bdbff3a, type: 3}
+  - {fileID: 8300000, guid: 669a3c52aa87b46618cb73f0b99591e6, type: 3}
+  - {fileID: 8300000, guid: 1e5a75446d0514b038f80d261773a61e, type: 3}
+  - {fileID: 8300000, guid: 657fdaac67bb6418ea9f643e29221b82, type: 3}
+  - {fileID: 8300000, guid: 9559b630fff844ae5bee9a72575185dc, type: 3}
+  - {fileID: 8300000, guid: 5a9d034e3eabb452299c3ec83f0d9dc6, type: 3}
+  - {fileID: 8300000, guid: a495af95858274801bde2d650e6f4701, type: 3}
+  - {fileID: 8300000, guid: 2b20dabc0a59d4dd88a03f2deef7a6ef, type: 3}
+  - {fileID: 8300000, guid: 78a733d4607524f1ebdf563bc0ccca65, type: 3}
+  - {fileID: 8300000, guid: 0df950eb84537491a9b8280f555cd611, type: 3}
+  - {fileID: 8300000, guid: bb2a61d0ae695410da7cb1011d8d9d01, type: 3}
+  - {fileID: 8300000, guid: e812e42da49764073aa069ff66bbf69c, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 301
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

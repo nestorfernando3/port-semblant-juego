@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quienes-habitan
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quienes-habitan
+  ordenMundo: 5
+  piezas:
+  - {fileID: 8300000, guid: b4986a6cfe3ca40adbaaa5d8a604b411, type: 3}
+  - {fileID: 8300000, guid: 8109c505c37654214a24b008b03320ed, type: 3}
+  - {fileID: 8300000, guid: 5d1eece9ac2d84404bdacf9a47985f73, type: 3}
+  - {fileID: 8300000, guid: 0e372abcfa81a46a783ffe8202fa8213, type: 3}
+  - {fileID: 8300000, guid: f741c794d58fb4244a8d15ab6e8f8908, type: 3}
+  - {fileID: 8300000, guid: 4fa4f79f23b044e7fb576074481b0f08, type: 3}
+  - {fileID: 8300000, guid: 3a4b4bf4d28d04a69bbee9a9463ebd02, type: 3}
+  - {fileID: 8300000, guid: 0f5d9dd36d90647e9b2839ec0ce1abf3, type: 3}
+  - {fileID: 8300000, guid: 4c958249ddd9348bfacfe8bde63d4201, type: 3}
+  - {fileID: 8300000, guid: 946201bbfcbef4c92b21cc8bd8b85507, type: 3}
+  - {fileID: 8300000, guid: c366f2c2d50704446894c5b5d1e0a4e9, type: 3}
+  - {fileID: 8300000, guid: e9bbce2a7c22b4d3fbb19369b8916e2a, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000030000000300000003000000
+  semillaPorDefecto: 501
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-estiba-cajas
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-estiba-cajas
+  ordenMundo: 2
+  piezas:
+  - {fileID: 8300000, guid: 7e520b7c94a6e41689fe862c35288a46, type: 3}
+  - {fileID: 8300000, guid: 4304ef37431df4b138164865706a422c, type: 3}
+  - {fileID: 8300000, guid: 7225b5296d59d41e4bc996a2b0c96c65, type: 3}
+  - {fileID: 8300000, guid: b08fc94440f8545b4a2aa2f834c9bafb, type: 3}
+  - {fileID: 8300000, guid: 8271e960f70104c38b525ba560e75377, type: 3}
+  - {fileID: 8300000, guid: 614b30ab080a34d79a5b758321fbcf2b, type: 3}
+  - {fileID: 8300000, guid: e590c7caa5ba34b69a96226bdceb44a4, type: 3}
+  - {fileID: 8300000, guid: 50026e8cd90ad448e8843c098f8d817a, type: 3}
+  - {fileID: 8300000, guid: b26b99f9a21a446bea723af9a7ba69e4, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 204
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

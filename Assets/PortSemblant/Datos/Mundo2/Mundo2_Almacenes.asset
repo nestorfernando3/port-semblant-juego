@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9c75b1222e641c58f73920fc082fde, type: 3}
+  m_Name: Mundo2_Almacenes
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeMundo
+  idMundo: mundo-2
+  nombreEscena: Almacenes
+  orden: 2
+  tecnica: 1
+  signos:
+  - {fileID: 11400000, guid: 15e893fb29e364da5ba9d55f4498ce38, type: 2}
+  - {fileID: 11400000, guid: 3c1226b50aaa04b0da2acec92db7fed8, type: 2}
+  - {fileID: 11400000, guid: 89421a0e946064d349c53974fda3263e, type: 2}
+  - {fileID: 11400000, guid: 79b468fce9f104bec9692fb4584c01bf, type: 2}
+  signosClaveRequeridos:
+  - clave-saco-cafe
+  idSignoPigmento: clave-saco-cafe
+  nombreSiguienteMundo: Pasaje
+  posicionEntrada: {x: 0, y: 0.05, z: 18}
+  luz:
+    activa: 1
+    variante: 0
+    rotacion: {x: 36, y: -38, z: 0}
+    intensidad: 1.68
+    bandas: {x: 0.11, y: 0.52, z: 0.04, w: 0.22}
+    tonos: {x: 0.46, y: 0.84, z: 0.18, w: 0.25}
+    niebla: 0.88
+    nocheCielo: 0

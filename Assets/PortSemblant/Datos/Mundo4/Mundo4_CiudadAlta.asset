@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9c75b1222e641c58f73920fc082fde, type: 3}
+  m_Name: Mundo4_CiudadAlta
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeMundo
+  idMundo: mundo-4
+  nombreEscena: CiudadAlta
+  orden: 4
+  tecnica: 3
+  signos:
+  - {fileID: 11400000, guid: db933037562934e4fbfd1bf28330b0f0, type: 2}
+  - {fileID: 11400000, guid: a41119fb1d9ea4adfaa3f990f2f4c5c3, type: 2}
+  - {fileID: 11400000, guid: aaacbbc04180245e8b431f319b417eef, type: 2}
+  - {fileID: 11400000, guid: 6d8e9e040b8d94780882d1cd17ce2d7b, type: 2}
+  signosClaveRequeridos:
+  - nombre-ciudad
+  idSignoPigmento: nombre-ciudad
+  nombreSiguienteMundo: BarrioViejo
+  posicionEntrada: {x: 0, y: 0.05, z: 20}
+  luz:
+    activa: 1
+    variante: 0
+    rotacion: {x: 7.5, y: 148, z: 0}
+    intensidad: 1.62
+    bandas: {x: 0.1, y: 0.46, z: 0.05, w: 0.28}
+    tonos: {x: 0.3, y: 0.74, z: 0.24, w: 0.34}
+    niebla: 0.78
+    nocheCielo: 0

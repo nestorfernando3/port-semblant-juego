@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Banco_Disputar
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: banco-disputar
+  familia: 
+  rasgo: 
+  verbo: 3
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 3
+  frecuenciaMelodia: 523.25
+  elementos:
+  - id: nombre-a
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: Port-Semblant
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: nombre-b
+    tipo: 5
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: La Otra Orilla
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-a
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-a
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: respaldo-b
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: respaldo-b
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-disputar-a
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: disputar-a
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-disputar-b
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: disputar-b
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: 
+    idPersona: persona-disputar-a
+    idPaleta: disputar-a
+    idVarianteVisual: persona-disputar-a
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.48, g: 0.12, b: 0.18, a: 1}
+    - {r: 0.76, g: 0.59, b: 0.22, a: 1}
+    - {r: 0.13, g: 0.2, b: 0.38, a: 1}
+    - {r: 0.74, g: 0.68, b: 0.56, a: 1}
+    pigmentoFigura: {r: 0.48, g: 0.12, b: 0.18, a: 1}
+  - idCosa: 
+    idPersona: persona-disputar-b
+    idPaleta: disputar-b
+    idVarianteVisual: persona-disputar-b
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.9, g: 0.41, b: 0.14, a: 1}
+    - {r: 0.76, g: 0.16, b: 0.48, a: 1}
+    - {r: 0.18, g: 0.68, b: 0.6, a: 1}
+    - {r: 0.88, g: 0.74, b: 0.62, a: 1}
+    pigmentoFigura: {r: 0.9, g: 0.41, b: 0.14, a: 1}
+  formas:
+  - id: dos-nombres
+    icono: dos-nombres
+  - id: plaza-canto
+    icono: plaza-canto
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa:
+  - nombre-a
+  - nombre-b
+  respaldos:
+  - idNombre: nombre-a
+    idPersona: respaldo-a
+  - idNombre: nombre-b
+    idPersona: respaldo-b
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-lava-tazas
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-lava-tazas
+  ordenMundo: 3
+  piezas:
+  - {fileID: 8300000, guid: 761b4a43ad39d466aaf1abe79616154a, type: 3}
+  - {fileID: 8300000, guid: dc421c758ebc241329f26506cc766674, type: 3}
+  - {fileID: 8300000, guid: 4e509a0b604b94eaca84950db9dadc2a, type: 3}
+  - {fileID: 8300000, guid: b9efb9740aec040d0891e5cc8555d32f, type: 3}
+  - {fileID: 8300000, guid: 7f09bb652acc54ee994c93930b9ece7a, type: 3}
+  - {fileID: 8300000, guid: 62ab62f5a7acf4762bc315ecc2eaba75, type: 3}
+  - {fileID: 8300000, guid: c56ff01fa0f964544bfdeb79b321753d, type: 3}
+  - {fileID: 8300000, guid: 96bd28d2140674913bf444f8a74d2b61, type: 3}
+  - {fileID: 8300000, guid: 4e2c3a12ada42439da261018d96e6d2b, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 304
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

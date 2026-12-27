@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-cose-toldo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-cose-toldo
+  ordenMundo: 3
+  piezas:
+  - {fileID: 8300000, guid: 34f34fb9d314046899ee2d794ac970c1, type: 3}
+  - {fileID: 8300000, guid: f0018d0ddaef745408fc9b990e44681d, type: 3}
+  - {fileID: 8300000, guid: abf4223f3521f4eb9a2398eaf534ef75, type: 3}
+  - {fileID: 8300000, guid: 5236cf3ed17404152b2a2ba4ee3fdcc5, type: 3}
+  - {fileID: 8300000, guid: 768f2d53767cc4c7492c758841ee181e, type: 3}
+  - {fileID: 8300000, guid: 110a17a97947743f0ae507f336f3109f, type: 3}
+  - {fileID: 8300000, guid: cce5659045dbc49e594be51b69715411, type: 3}
+  - {fileID: 8300000, guid: e8721a99607e54c45b5c3ab1bafd28f6, type: 3}
+  - {fileID: 8300000, guid: 6439dede77bdc4fd985801e85e44fde2, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 305
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

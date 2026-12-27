@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_UmbralFachada
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: umbral-fachada
+  familia: fachada-postal
+  rasgo: Fachada copiada de una postal que copia otra postal
+  verbo: 4
+  verbosAdicionales: 01000000
+  esUmbral: 1
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 0
+  requiereCosa: 1
+  tecnica: 4
+  frecuenciaMelodia: 440
+  elementos:
+  - id: postal-copia-1
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: postal-copia-2
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: muro-de-fachada
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: vecina-fachada
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: fachada-noche
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: muro-de-fachada
+    idPersona: vecina-fachada
+    idPaleta: fachada-noche
+    idVarianteVisual: vecina-fachada
+    ladoApartarse: -1
+    alcanceZona: 6.2
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.88, g: 0.54, b: 0.2, a: 1}
+    - {r: 0.16, g: 0.42, b: 0.56, a: 1}
+    - {r: 0.95, g: 0.78, b: 0.44, a: 1}
+    - {r: 0.7, g: 0.6, b: 0.5, a: 1}
+    pigmentoFigura: {r: 0.88, g: 0.54, b: 0.2, a: 1}
+  formas:
+  - id: hilo-abierto
+    icono: hilo-abierto
+  - id: casa-abierta
+    icono: casa-abierta
+  vecinosDistinguibles: []
+  ordenHuellas:
+  - postal-copia-1
+  - postal-copia-2
+  idCosaDelRastro: muro-de-fachada
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

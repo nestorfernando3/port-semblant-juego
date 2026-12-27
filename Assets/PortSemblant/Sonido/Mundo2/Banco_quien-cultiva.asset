@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-cultiva
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-cultiva
+  ordenMundo: 2
+  piezas:
+  - {fileID: 8300000, guid: 0881cc03398ad4405b8eeae4d4bcffd9, type: 3}
+  - {fileID: 8300000, guid: fffe266e917664827bc5c602fe4c150e, type: 3}
+  - {fileID: 8300000, guid: e782930cad2a841d18881575db7127d6, type: 3}
+  - {fileID: 8300000, guid: 0bbe74e78816641f5a63220bb590a45c, type: 3}
+  - {fileID: 8300000, guid: 7affddf092495455cb115cf5f0b365d9, type: 3}
+  - {fileID: 8300000, guid: e0073c7db6ab04460901cbe5f7df99f9, type: 3}
+  - {fileID: 8300000, guid: 1f9e4f55f8b0044a8b3ac902f5b5981c, type: 3}
+  - {fileID: 8300000, guid: 28c2f975aa013437aa7f2f4f24b59e20, type: 3}
+  - {fileID: 8300000, guid: c74c4fc92474f49fdb4ec3f1d3a4e985, type: 3}
+  - {fileID: 8300000, guid: ae9fd053258ae4f649f102162c3cf7cd, type: 3}
+  - {fileID: 8300000, guid: 98ef97e335d7e4395947284a0c3a6e09, type: 3}
+  - {fileID: 8300000, guid: bc72555fa363640bca9b3292bea8c7cf, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 201
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

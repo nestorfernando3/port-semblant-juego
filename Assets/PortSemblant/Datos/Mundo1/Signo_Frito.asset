@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Frito
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: frito
+  familia: letrero-impreso-de-pescado
+  rasgo: "Fr\xEDe el pescado"
+  verbo: 0
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 0
+  requiereCosa: 0
+  tecnica: 0
+  frecuenciaMelodia: 493.88
+  elementos:
+  - id: pescado-frito
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-frie
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: frito
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: pescado-frito
+    idPersona: quien-frie
+    idPaleta: frito
+    idVarianteVisual: frito
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.86, g: 0.32, b: 0.14, a: 1}
+    - {r: 0.94, g: 0.58, b: 0.16, a: 1}
+    - {r: 0.48, g: 0.24, b: 0.42, a: 1}
+    - {r: 0.92, g: 0.78, b: 0.52, a: 1}
+    pigmentoFigura: {r: 0.86, g: 0.32, b: 0.14, a: 1}
+  formas:
+  - id: sarten
+    icono: sarten
+  - id: pescado-en-aceite
+    icono: pescado-en-aceite
+  vecinosDistinguibles:
+  - seco
+  - vivo
+  - hielo
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

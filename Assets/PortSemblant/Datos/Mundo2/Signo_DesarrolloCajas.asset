@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_DesarrolloCajas
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: desarrollo-cajas
+  familia: sello-produit-de-france
+  rasgo: Manchadas de melaza, sal y tierra roja
+  verbo: 1
+  verbosAdicionales: 00000000
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 0
+  requiereCosa: 1
+  tecnica: 1
+  frecuenciaMelodia: 493.88
+  elementos:
+  - id: caja-sello-gemelo
+    tipo: 0
+    familia: sello-produit-de-france
+    rasgo: "Sello id\xE9ntico sin mancha de carga"
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-melaza
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-sal
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-tierra
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: carga-local-cajas
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-estiba-cajas
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: estiba
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: carga-local-cajas
+    idPersona: quien-estiba-cajas
+    idPaleta: estiba
+    idVarianteVisual: quien-estiba-cajas
+    ladoApartarse: 0
+    alcanceZona: 4.8
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.36, g: 0.62, b: 0.64, a: 1}
+    - {r: 0.58, g: 0.28, b: 0.16, a: 1}
+    - {r: 0.78, g: 0.3, b: 0.18, a: 1}
+    - {r: 0.86, g: 0.79, b: 0.66, a: 1}
+    pigmentoFigura: {r: 0.78, g: 0.3, b: 0.18, a: 1}
+  formas:
+  - id: carga-mar-sal
+    icono: bloque
+  - id: rastro-estiba
+    icono: huella
+  - id: lona-carga
+    icono: vela
+  vecinosDistinguibles:
+  - caja-sello-gemelo
+  ordenHuellas:
+  - huella-melaza
+  - huella-sal
+  - huella-tierra
+  idCosaDelRastro: carga-local-cajas
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_PostalVendedora
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: postal-vendedora
+  familia: postal-pasaje
+  rasgo: "La postal se ampl\xEDa para mostrar estudio, tel\xF3n y carga"
+  verbo: 2
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 1
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 2
+  frecuenciaMelodia: 523.25
+  elementos:
+  - id: parte-fotografo
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-telon
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-carga
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: la-vendedora
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: vendedora
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: taller-telon
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: taller
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: 
+    idPersona: la-vendedora
+    idPaleta: vendedora
+    idVarianteVisual: la-vendedora
+    ladoApartarse: 0
+    alcanceZona: 6.2
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.92, g: 0.11, b: 0.24, a: 1}
+    - {r: 0.06, g: 0.58, b: 0.38, a: 1}
+    - {r: 0.99, g: 0.93, b: 0.72, a: 1}
+    - {r: 0.95, g: 0.78, b: 0.64, a: 1}
+    pigmentoFigura: {r: 0.92, g: 0.11, b: 0.24, a: 1}
+  - idCosa: 
+    idPersona: taller-telon
+    idPaleta: taller
+    idVarianteVisual: taller-telon
+    ladoApartarse: 0
+    alcanceZona: 6.2
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.48, g: 0.16, b: 0.86, a: 1}
+    - {r: 0.98, g: 0.82, b: 0.1, a: 1}
+    - {r: 0.2, g: 0.58, b: 0.88, a: 1}
+    - {r: 0.86, g: 0.9, b: 0.97, a: 1}
+    pigmentoFigura: {r: 0.48, g: 0.16, b: 0.86, a: 1}
+  formas:
+  - id: marco-ampliado
+    icono: marco-ampliado
+  - id: telon
+    icono: telon
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas:
+  - parte-fotografo
+  - parte-telon
+  - parte-carga
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

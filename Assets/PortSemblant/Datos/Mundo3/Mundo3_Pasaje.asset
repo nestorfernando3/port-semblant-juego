@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9c75b1222e641c58f73920fc082fde, type: 3}
+  m_Name: Mundo3_Pasaje
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeMundo
+  idMundo: mundo-3
+  nombreEscena: Pasaje
+  orden: 3
+  tecnica: 2
+  signos:
+  - {fileID: 11400000, guid: 09fc271c056164274bc802d483ae82a4, type: 2}
+  - {fileID: 11400000, guid: 88377c4b2784849cba8f9bff5791eada, type: 2}
+  - {fileID: 11400000, guid: ad64383f2532d4adbae9afc877be049f, type: 2}
+  - {fileID: 11400000, guid: fd0ba1cb3066a4446bae44620eb2e9c5, type: 2}
+  signosClaveRequeridos:
+  - postal-vendedora
+  idSignoPigmento: postal-vendedora
+  nombreSiguienteMundo: CiudadAlta
+  posicionEntrada: {x: 0, y: 0.05, z: 6}
+  luz:
+    activa: 1
+    variante: 0
+    rotacion: {x: 64, y: 0, z: 0}
+    intensidad: 1.68
+    bandas: {x: 0.03, y: 0.155, z: 0.03, w: 0.14}
+    tonos: {x: 0.46, y: 0.86, z: 0.14, w: 0.22}
+    niebla: 0.88
+    nocheCielo: 0

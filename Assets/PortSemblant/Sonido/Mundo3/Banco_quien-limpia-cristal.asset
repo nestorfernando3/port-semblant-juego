@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-limpia-cristal
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-limpia-cristal
+  ordenMundo: 3
+  piezas:
+  - {fileID: 8300000, guid: 3aef1cddf766b4d998fab15ca6a07aa8, type: 3}
+  - {fileID: 8300000, guid: a2679ed51072845d4884670443825c0a, type: 3}
+  - {fileID: 8300000, guid: 78f12f59e6c654ae1a970a424f0c68be, type: 3}
+  - {fileID: 8300000, guid: 38bb90ea54d944a70bd3abaffda14aa0, type: 3}
+  - {fileID: 8300000, guid: 193f2c2f829da4c6fbe98b6babd7ccd2, type: 3}
+  - {fileID: 8300000, guid: fabbbfaae4cbe4154a21e4422aa2de24, type: 3}
+  - {fileID: 8300000, guid: cf89abe1a05754e52af555b72a565016, type: 3}
+  - {fileID: 8300000, guid: 6822d8069717c4f3b9888c434cc505d5, type: 3}
+  - {fileID: 8300000, guid: dcfc00d7575b64a03a3ee0e79dcc36c1, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 303
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

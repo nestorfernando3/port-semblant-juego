@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-mantiene-grua
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-mantiene-grua
+  ordenMundo: 4
+  piezas:
+  - {fileID: 8300000, guid: c60eb90960eae4eeb9f3e627dbac46fb, type: 3}
+  - {fileID: 8300000, guid: 0a97a6a8f48c3464099c87e91d287a03, type: 3}
+  - {fileID: 8300000, guid: 3e75f62ecb4c74d85be01c25d42a8113, type: 3}
+  - {fileID: 8300000, guid: 8bde80de920104e1eadfc1bd1c338ec7, type: 3}
+  - {fileID: 8300000, guid: 5524c4cd1fd90471b826dbdc1aaaa91f, type: 3}
+  - {fileID: 8300000, guid: 2f2c49f5dc61a4a96b7b68ce56ea52e6, type: 3}
+  - {fileID: 8300000, guid: fc8e1a87cbc3e4175bef343a30b6f0af, type: 3}
+  - {fileID: 8300000, guid: 289cfa1a83b0a477280f58f1fb9128ea, type: 3}
+  - {fileID: 8300000, guid: 02709c198f5da4855a9e1b523edde534, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 404
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

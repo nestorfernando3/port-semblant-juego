@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_taller-telon
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: taller-telon
+  ordenMundo: 3
+  piezas:
+  - {fileID: 8300000, guid: 6dc05b788a4d747c8a4a64d4e27c62bb, type: 3}
+  - {fileID: 8300000, guid: 7c968f34f4b5a44879234bb4f2a5756f, type: 3}
+  - {fileID: 8300000, guid: ab89a383fc39446d09a16f4df9ce6744, type: 3}
+  - {fileID: 8300000, guid: dd1d0c04701d34453a24de4a8709550d, type: 3}
+  - {fileID: 8300000, guid: c02a60811bd7a43ac91ce9d5fe761717, type: 3}
+  - {fileID: 8300000, guid: a6a364145714241b1b291d4310b896a7, type: 3}
+  - {fileID: 8300000, guid: 8f8fd72b75ecf47a79a1838125070505, type: 3}
+  - {fileID: 8300000, guid: f0dee85f9056b4db289ea07513867cf3, type: 3}
+  - {fileID: 8300000, guid: 18cb71d0b054b49fc9aa9c8dfa435242, type: 3}
+  - {fileID: 8300000, guid: 587bc935bb7b24ab39982c5e2b2db827, type: 3}
+  - {fileID: 8300000, guid: e6cdbc799dbe0482cbb58874b235e822, type: 3}
+  - {fileID: 8300000, guid: e957af6c780ec46d0b29ddba571fa9b1, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 302
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

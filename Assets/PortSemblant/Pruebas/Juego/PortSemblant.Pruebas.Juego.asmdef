@@ -1,0 +1,1 @@
+{ "name": "PortSemblant.Pruebas.Juego", "references": ["PortSemblant.Runtime", "UnityEngine.UI", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "UnityEngine.TestRunner", "UnityEditor.TestRunner"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

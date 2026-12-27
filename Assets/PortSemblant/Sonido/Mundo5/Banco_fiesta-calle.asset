@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_fiesta-calle
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: fiesta-calle
+  ordenMundo: 5
+  piezas:
+  - {fileID: 8300000, guid: 2468b2eb1ad974e50b657f2af6e81559, type: 3}
+  - {fileID: 8300000, guid: 5dda38cb71b764979bf32f19590c8b34, type: 3}
+  - {fileID: 8300000, guid: d707eeee9d7d44ff5aa6289f082d7a8e, type: 3}
+  - {fileID: 8300000, guid: 2cb8a46d17acd4b42b786f61c0969346, type: 3}
+  - {fileID: 8300000, guid: 80432a1dc2b1f49c4a8360bf4277b48c, type: 3}
+  - {fileID: 8300000, guid: d37484d2c8b5e4a9888a1752db96e114, type: 3}
+  - {fileID: 8300000, guid: 106d43c8ef8e349bdbe1ccab92fa6ada, type: 3}
+  - {fileID: 8300000, guid: b4c00dea4e2a549b08df61de6e446cc6, type: 3}
+  - {fileID: 8300000, guid: b74964a16589d44f5abcd83c8c036a76, type: 3}
+  - {fileID: 8300000, guid: 506fd3969e9de4ab4b54907831ae3e99, type: 3}
+  - {fileID: 8300000, guid: abb03053b152c424bb26af053cbb221c, type: 3}
+  - {fileID: 8300000, guid: 1a524a479930a46d181a0d48c62296ea, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 502
+  volumenBase: 0.68
+  esperaMinima: 0.28
+  esperaMaxima: 1.48
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 1

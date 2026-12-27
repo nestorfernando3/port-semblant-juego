@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a9c75b1222e641c58f73920fc082fde, type: 3}
+  m_Name: Mundo5_BarrioViejo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeMundo
+  idMundo: mundo-5
+  nombreEscena: BarrioViejo
+  orden: 5
+  tecnica: 4
+  signos:
+  - {fileID: 11400000, guid: b5926d213213040bcb798fd6fdb8142e, type: 2}
+  - {fileID: 11400000, guid: 72333a6f98848452e8f8227a7936d94a, type: 2}
+  - {fileID: 11400000, guid: 614ce92034ab14efc85e4e5edfc964f6, type: 2}
+  - {fileID: 11400000, guid: a420b0e117d384fd0b7d97171cc64db7, type: 2}
+  signosClaveRequeridos:
+  - casa-postal
+  idSignoPigmento: casa-postal
+  nombreSiguienteMundo: Regreso
+  posicionEntrada: {x: 0, y: 2.05, z: 6}
+  luz:
+    activa: 1
+    variante: 1
+    rotacion: {x: 30, y: 18, z: 0}
+    intensidad: 1.28
+    bandas: {x: 0.11, y: 0.44, z: 0.03, w: 0.44}
+    tonos: {x: 0.24, y: 0.68, z: 0, w: 0.38}
+    niebla: 0.4
+    nocheCielo: 0.88

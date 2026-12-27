@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-anota-caja
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-anota-caja
+  ordenMundo: 4
+  piezas:
+  - {fileID: 8300000, guid: 2515e368340d04d18ae646c23a9ef321, type: 3}
+  - {fileID: 8300000, guid: 6bbcf8072215a4c23a7c7d2635d332d9, type: 3}
+  - {fileID: 8300000, guid: fc13ceea124b44c5280cd76a398e2a1f, type: 3}
+  - {fileID: 8300000, guid: 695be2134a5ea495c9b5979359bb46b7, type: 3}
+  - {fileID: 8300000, guid: 265dbde4be9f54594a8643295ebc8a79, type: 3}
+  - {fileID: 8300000, guid: 519fe031ae6ea4ab4ba444a8788d43fc, type: 3}
+  - {fileID: 8300000, guid: c5b9f140adc0748238059296d6f1906b, type: 3}
+  - {fileID: 8300000, guid: 851ab92467a394e9f8ce9c5120983423, type: 3}
+  - {fileID: 8300000, guid: f255d881cc7244b0fa022406fbf051e7, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 405
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

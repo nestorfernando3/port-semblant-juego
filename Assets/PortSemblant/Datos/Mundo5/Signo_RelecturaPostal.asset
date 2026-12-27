@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_RelecturaPostal
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: relectura-postal
+  familia: postal-pasaje
+  rasgo: "La postal del Pasaje rele\xEDda en la calle nocturna"
+  verbo: 4
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 1
+  tecnica: 4
+  frecuenciaMelodia: 587.33
+  elementos:
+  - id: postal-del-pasaje
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: mundo-3
+    idSignoOrigen: postal-vendedora
+  - id: vendedora-barrio
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: postal-noche
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: postal-del-pasaje
+    idPersona: vendedora-barrio
+    idPaleta: postal-noche
+    idVarianteVisual: vendedora-barrio
+    ladoApartarse: -1
+    alcanceZona: 6.2
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.86, g: 0.28, b: 0.34, a: 1}
+    - {r: 0.16, g: 0.52, b: 0.48, a: 1}
+    - {r: 0.96, g: 0.88, b: 0.7, a: 1}
+    - {r: 0.76, g: 0.66, b: 0.56, a: 1}
+    pigmentoFigura: {r: 0.86, g: 0.28, b: 0.34, a: 1}
+  formas:
+  - id: marco-ampliado
+    icono: marco-ampliado
+  - id: telon
+    icono: telon
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

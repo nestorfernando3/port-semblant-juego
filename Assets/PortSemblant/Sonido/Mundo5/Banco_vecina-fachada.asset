@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_vecina-fachada
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: vecina-fachada
+  ordenMundo: 5
+  piezas:
+  - {fileID: 8300000, guid: 8baf9e5aa1dea4db9bbfe4489d392e6a, type: 3}
+  - {fileID: 8300000, guid: 8959d20578516496bb57a1bae1429680, type: 3}
+  - {fileID: 8300000, guid: a68978610823a4bf89cd5592e33815a0, type: 3}
+  - {fileID: 8300000, guid: 89c76623df52d4f978d809e08f803f5b, type: 3}
+  - {fileID: 8300000, guid: 635cc5255b84944ec9bb6bcc4b239495, type: 3}
+  - {fileID: 8300000, guid: 4117c8726d2034103b2c67bf19c3a0dd, type: 3}
+  - {fileID: 8300000, guid: 52cd8635cd7bd449ba4bbcd952ca4efb, type: 3}
+  - {fileID: 8300000, guid: 40966c938b12a4317be9b5b73dc9c63b, type: 3}
+  - {fileID: 8300000, guid: 576c472882f8c4faca30a5f47d93ae22, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 503
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

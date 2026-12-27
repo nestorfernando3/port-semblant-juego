@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-cuida-frigorifico
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-cuida-frigorifico
+  ordenMundo: 2
+  piezas:
+  - {fileID: 8300000, guid: b83d9056fe7ff4d988aed143b9945265, type: 3}
+  - {fileID: 8300000, guid: 89ae80282593c462db24365b193656c2, type: 3}
+  - {fileID: 8300000, guid: 7cd6b7ea5e33b4f73ab2e9e4414b4b38, type: 3}
+  - {fileID: 8300000, guid: d6cba559b6d4246d788af6e2868476d8, type: 3}
+  - {fileID: 8300000, guid: 3ec285e8a38b842cea341dae2d9a883b, type: 3}
+  - {fileID: 8300000, guid: 1266a7901557848079e86f40de82ff1c, type: 3}
+  - {fileID: 8300000, guid: deb1d221775364de9999354a8da289cc, type: 3}
+  - {fileID: 8300000, guid: 7808168ec99494777a44c1003b72f109, type: 3}
+  - {fileID: 8300000, guid: 687c46806f575463cbe3fc1a277fb7e4, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 205
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

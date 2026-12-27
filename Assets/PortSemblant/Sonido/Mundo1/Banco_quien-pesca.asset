@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-pesca
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-pesca
+  ordenMundo: 1
+  piezas:
+  - {fileID: 8300000, guid: e3752beb90365446d866f5bf4dfdbb77, type: 3}
+  - {fileID: 8300000, guid: c1f816a92d633488a827aa52818f8f7a, type: 3}
+  - {fileID: 8300000, guid: 2091c1995ce31439193d0e932c00db73, type: 3}
+  - {fileID: 8300000, guid: a2d511984b37540f0aa21a1388fe6f25, type: 3}
+  - {fileID: 8300000, guid: 387d0d9c1d6cf416299662cb83408788, type: 3}
+  - {fileID: 8300000, guid: 9794c98c79ecd430ba774de6de8e723a, type: 3}
+  - {fileID: 8300000, guid: c251968ad456d4456963b31c7e099d13, type: 3}
+  - {fileID: 8300000, guid: 41f17cdf854c24ea59004bda1984e851, type: 3}
+  - {fileID: 8300000, guid: 7edd9a5c637ad41d69a7310c08424975, type: 3}
+  - {fileID: 8300000, guid: 336e5358242e8439cbab250defb5cc08, type: 3}
+  - {fileID: 8300000, guid: 4648c5652168640ed8d48f1529195a7e, type: 3}
+  - {fileID: 8300000, guid: 8daf28a748e094e7e830532a38d5a4ec, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 102
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Seco
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: seco
+  familia: letrero-impreso-de-pescado
+  rasgo: Seca el pescado
+  verbo: 0
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 1
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 0
+  frecuenciaMelodia: 523.25
+  elementos:
+  - id: pescado-seco
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-seca
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: seco
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-pesca
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: pesca
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: pescado-seco
+    idPersona: quien-seca
+    idPaleta: seco
+    idVarianteVisual: quien-seca
+    ladoApartarse: 0
+    alcanceZona: 4.5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.87, g: 0.25, b: 0.17, a: 1}
+    - {r: 0.95, g: 0.68, b: 0.2, a: 1}
+    - {r: 0.05, g: 0.5, b: 0.54, a: 1}
+    - {r: 0.9, g: 0.72, b: 0.5, a: 1}
+    pigmentoFigura: {r: 0.87, g: 0.25, b: 0.17, a: 1}
+  - idCosa: pescado-seco
+    idPersona: quien-pesca
+    idPaleta: pesca
+    idVarianteVisual: quien-pesca
+    ladoApartarse: 0
+    alcanceZona: 5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.12, g: 0.31, b: 0.7, a: 1}
+    - {r: 0.2, g: 0.62, b: 0.52, a: 1}
+    - {r: 0.94, g: 0.5, b: 0.14, a: 1}
+    - {r: 0.5, g: 0.68, b: 0.8, a: 1}
+    pigmentoFigura: {r: 0.12, g: 0.31, b: 0.7, a: 1}
+  formas:
+  - id: pescado-tendido
+    icono: pescado-tendido
+  - id: espina
+    icono: espina
+  - id: pez-salto
+    icono: pez-salto
+  vecinosDistinguibles:
+  - vivo
+  - frito
+  - hielo
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

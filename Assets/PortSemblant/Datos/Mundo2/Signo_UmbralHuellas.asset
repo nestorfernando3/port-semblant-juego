@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_UmbralHuellas
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: umbral-huellas
+  familia: letrero-repintado
+  rasgo: Gotea pintura fresca hasta unos zapatos
+  verbo: 1
+  verbosAdicionales: 
+  esUmbral: 1
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 0
+  requiereCosa: 1
+  tecnica: 1
+  frecuenciaMelodia: 440
+  elementos:
+  - id: huella-pintura-1
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-pintura-2
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: zapatos-con-pintura
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-repinta
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: pintura
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: zapatos-con-pintura
+    idPersona: quien-repinta
+    idPaleta: pintura
+    idVarianteVisual: quien-repinta
+    ladoApartarse: 0
+    alcanceZona: 4.6
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.2, g: 0.44, b: 0.5, a: 1}
+    - {r: 0.76, g: 0.56, b: 0.28, a: 1}
+    - {r: 0.74, g: 0.3, b: 0.2, a: 1}
+    - {r: 0.86, g: 0.82, b: 0.72, a: 1}
+    pigmentoFigura: {r: 0.74, g: 0.3, b: 0.2, a: 1}
+  formas:
+  - id: rastro-pintura
+    icono: huella
+  - id: trazo-fresco
+    icono: hilo-abierto
+  vecinosDistinguibles: []
+  ordenHuellas:
+  - huella-pintura-1
+  - huella-pintura-2
+  idCosaDelRastro: zapatos-con-pintura
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

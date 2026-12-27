@@ -1,0 +1,210 @@
+archivo,autor,herramienta,ia_generativa,licencia,cambios_manuales,fecha
+Referencias/dibujos/*,Néstor De León,Krita y Rebelle,no,Obra propia,Recortes de una captura de Instagram,2026-12-27
+Assets/PortSemblant/Escenas/*,Néstor De León con Claude,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Materiales/*,Néstor De León con Claude,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Figura/*,Néstor De León con Claude,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/*,Néstor De León con Claude,HLSL,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Texturas/Pigmento.png,Néstor De León con Claude,Script de editor de Unity (textura por procedimiento),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Settings/Grisalla_*.asset,Néstor De León con Claude,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Mallas/*,Néstor De León con Claude,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Gramatica/*.cs,Néstor De León con Codex,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasGramatica.cs,Néstor De León con Codex,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Datos/*.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Juego/*.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/*.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo1/*.asset,Néstor De León con Antigravity,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/LineaDeVinculo.shader,Néstor De León con Antigravity,HLSL,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/MarcaDeTinta.shader,Néstor De León con Antigravity,HLSL,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/FormaPintada.shader,Néstor De León con Antigravity,HLSL,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/ImpresoTextura.shader,Néstor De León con Antigravity,HLSL,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/VolumenDeEncuadre.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMundo1Datos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMundo1.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/*,Néstor De León con Antigravity,Python (numpy y scipy; síntesis por código en Tools/sonido),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Estudios/sonido/*,Néstor De León con Antigravity,Python (numpy scipy y matplotlib en Tools/sonido),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Estudios/habitantes/mascaras/*.png,Néstor De León con Antigravity,Antigravity (image-generator / Nano Banana) sobre copias de Referencias/dibujos/,sí (imagen),Obra del proyecto,Selección y descarte manual; flor de latón y arco y mano rehechas,2026-12-27
+Assets/PortSemblant/Mascaras/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (scripts en Tools/blender/mascaras/),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Mascaras/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMascaras.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Mascaras/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMascaras.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Puestos/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mercado/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Muelle/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Colinas/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Pescados/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Materiales/*,Néstor De León con Antigravity,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Prefabs/*,Néstor De León con Antigravity,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/Muestrario.unity,Néstor De León con Antigravity,Script de editor de Unity,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/MuestrasTecnicas.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMuestras.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Materiales/Muestras/*,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMuestras.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Shaders/Zonas.hlsl,Néstor De León con Antigravity,HLSL (extensión de técnicas y banco seco),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Materiales/Modelo_Madera_Estructura.mat,Néstor De León con Antigravity,Script de editor de Unity (FabricaDeModelos),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasVestidoMundo1.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Gramatica/VerboDelSigno.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Gramatica/ReglaDeSigno.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirBancoDeVerbos.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/BancoDeVerbos/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirBancoDeVerbos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/BancoDeVerbos.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirBancoDeVerbos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasVerbosGramatica.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasBancoDeVerbosDatos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasBancoDeVerbos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Texturas/OleoPinceladas.png,Néstor De León con Antigravity,Script de editor de Unity (ConstruirGrisalla.cs; textura por procedimiento referenciada en ig-cuerpo-y-noche.png),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Resources/Textos/es.json,Néstor De León con Antigravity,JSON de textos del marco en español,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Resources/Textos/fr.json,Néstor De León con Antigravity,JSON de textos del marco en francés (con nota interna de revisión pendiente),sí (código),Obra del proyecto,Pendiente de revisión por hablante nativo de francés,2026-12-27
+Assets/PortSemblant/Resources/Textos/en.json,Néstor De León con Antigravity,JSON de textos del marco en inglés,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Marco/*.cs,Néstor De León con Antigravity,C# y uGUI (sprites de papel y tinta por procedimiento),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/FabricaDeSignosDeRegreso.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirRegreso.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Regreso/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirRegreso.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/Regreso.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirRegreso.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMarcoDatos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMarcoJuego.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasMarco.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Resources/Fuentes/Lato-Regular.ttf,Łukasz Dziedzic (tyPoland),Copiado desde paquete URP de Unity (Samples~/URPPackageSamples),no,SIL Open Font License 1.1,Ninguno,2026-12-27
+Assets/PortSemblant/Materiales/CartelEnBlanco.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirRegreso.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/mundo2/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python),sí (código),Obra del proyecto,Ajustes tras revisión de siluetas (botas sal y muelle),2026-12-27
+Assets/PortSemblant/Modelos/Mundo2/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo2/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo2.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo2/Prefabs/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo2.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirMundo2*.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo2/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo2.Datos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/Almacenes.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo2.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMundo2Datos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMundo2.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasMundo2.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo2/Mallas/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo2.Dibujos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/mundo5/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo5/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX sobre copias y referencias de Referencias/dibujos/),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo5/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo5.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo5/Prefabs/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo5.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo5/Mallas/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo5.Dibujos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirMundo5*.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo5/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo5.Datos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/BarrioViejo.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo5.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMundo5Datos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMundo5.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasMundo5.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculaEscaparate.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/mundo4/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo4/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX en Tools/blender/mundo4/),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo4/Prefabs/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo4.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo4/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo4.Modelos.cs y ConstruirMundo4.Texturas.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo4/Shaders/*.shader,Néstor De León con Antigravity,HLSL (M4ImpresoTextura y M4PintadoTextura),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo4/Texturas/*.png,Néstor De León con Antigravity,Script de editor de Unity (texturas tipográficas y de pincel por código en ConstruirMundo4.Texturas.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Mundo4/*.cs,Néstor De León con Antigravity,C# (VistaCiudadTendida PrensaCatalogoAnimada y CuadroDelJugadorEnVenta),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo4/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo4.Datos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/CiudadAlta.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo4.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirMundo4*.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMundo4Datos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMundo4.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasMundo4.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/mundo3/*,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python; referenciados en Referencias/dibujos/),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/Materiales/*,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo3.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/Prefabs/*,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo3.Modelos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/Mundos/ConstruirMundo3*.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Datos/Mundo3/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo3.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/Pasaje.unity,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo3.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMundo3Datos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMundo3.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasMundo3.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/mundo3/vestido_y_dibujos.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python; escaparates reflejos bancos y Biblioteca de Hierro),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/pasaje_escaparate_modas.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/pasaje_escaparate_relojes.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/pasaje_reflejo_transeunte.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/pasaje_banco_maceta.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/pasaje_biblioteca_remate.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Modelos/Mundo3/Mallas/*.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirMundo3.Signos.cs; pinceladas de acrílico),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/DefaultVolumeProfile.asset,Néstor De León Llanos con Claude,Unity 6.3 (URP),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/UniversalRenderPipelineGlobalSettings.asset,Néstor De León Llanos con Claude,Unity 6.3 (URP),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Settings/PortSemblant_*.asset,Néstor De León Llanos con Claude,Script de editor de Unity (URP),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/*.cs,Néstor De León Llanos con Claude y Antigravity,C# y Unity 6.3,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/PortSemblant.Runtime.asmdef,Néstor De León Llanos con Claude,Unity 6.3 (definición de ensamblado),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Sonido/*.cs,Néstor De León Llanos con Antigravity,C# y Unity 6.3,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/*.cs,Néstor De León Llanos con Claude y Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/PortSemblant.Editor.asmdef,Néstor De León Llanos con Claude,Unity 6.3 (definición de ensamblado),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PortSemblant.Pruebas.Editor.asmdef,Néstor De León Llanos con Claude,Unity 6.3 (definición de ensamblado),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasCamara.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasGrisalla.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMovimiento.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMascaras.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasModelos.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasSonido.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasTecnicas.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasIdentificadoresEntreMundos.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PortSemblant.Pruebas.Juego.asmdef,Néstor De León Llanos con Claude,Unity 6.3 (definición de ensamblado),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasCamaraJuego.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasRecorrido.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/Peliculas.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasSonidoJuego.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasZonasJuego.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasJuegoEntero.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasJuegoEntero.Ayuda.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculasJuegoEntero.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/sonido/*.py,Néstor De León Llanos con Antigravity,Python (numpy scipy y matplotlib),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/sonido/mundos/*,Néstor De León con Antigravity,Python (numpy scipy y matplotlib; síntesis por código sin IA de audio),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/Mundo2/*,Néstor De León con Antigravity,Python (síntesis por código en Tools/sonido/mundos) y Unity Editor (BancoSonidoVivo),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/Mundo3/*,Néstor De León con Antigravity,Python (síntesis por código en Tools/sonido/mundos) y Unity Editor (BancoSonidoVivo),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/Mundo4/*,Néstor De León con Antigravity,Python (síntesis por código en Tools/sonido/mundos) y Unity Editor (BancoSonidoVivo),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/Mundo5/*,Néstor De León con Antigravity,Python (síntesis por código en Tools/sonido/mundos) y Unity Editor (BancoSonidoVivo),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Sonido/SeleccionSimulacro.asset,Néstor De León con Antigravity,Script de editor de Unity (ConstruirSonidoMundos.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Sonido/SeleccionSimulacro.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Sonido/BancoSonidoVivo.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Sonido/MemoriaSonido.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirSonidoMundos.cs,Néstor De León con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasSonidoMundos.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasSonidoMundosJuego.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Estudios/sonido/mundos/*,Néstor De León con Antigravity,Python (numpy scipy y matplotlib en Tools/sonido/mundos),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/*.fbx,Néstor De León con Antigravity (Gemini),Blender 4.2.7 LTS (scripts en Tools/blender/personajes/),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/*.prefab,Néstor De León con Antigravity (Gemini),Script de editor de Unity (ConstruirPersonajes.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/Materiales/*.mat,Néstor De León con Antigravity (Gemini),Script de editor de Unity (ConstruirPersonajes.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Escenas/Elenco.unity,Néstor De León con Antigravity (Gemini),Script de editor de Unity (ConstruirPersonajes.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Personajes/*.cs,Néstor De León con Antigravity,C#,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasPersonajes.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasPersonajesJuego.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PeliculaPersonajes.cs,Néstor De León con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/personajes/mundo2/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python y Pillow para siluetas y láminas),sí (código),Obra del proyecto,Iteración de siluetas,2026-12-27
+Assets/PortSemblant/Personajes/Mundo2/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX sobre Referencias/dibujos/),sí (código),Obra del proyecto,Ajustes geométricos,2026-12-27
+Assets/PortSemblant/Personajes/Mundo2/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo2.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/Mundo2/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo2.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Personajes/GestosMundo2.cs,Néstor De León con Antigravity,C# (gestos y comportamiento del Mundo 2),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirPersonajesMundo2.cs,Néstor De León con Antigravity,C# y Unity Editor (prefabs y montaje por idPersona del Mundo 2),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/personajes/mundo3/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python y Pillow para siluetas y láminas),sí (código),Obra del proyecto,Iteración de siluetas,2026-12-27
+Assets/PortSemblant/Personajes/Mundo3/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX sobre Referencias/dibujos/),sí (código),Obra del proyecto,Ajustes geométricos,2026-12-27
+Assets/PortSemblant/Personajes/Mundo3/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo3.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/Mundo3/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo3.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Personajes/GestosMundo3.cs,Néstor De León con Antigravity,C# (gestos y comportamiento del Mundo 3),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirPersonajesMundo3.cs,Néstor De León con Antigravity,C# y Unity Editor (prefabs y montaje por idPersona del Mundo 3),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/personajes/mundo4/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python; cuerpos poses siluetas y láminas del Mundo 4),sí (código),Obra del proyecto,Tres iteraciones de crítica a ciegas sobre siluetas en negro y ajuste de manos y utensilios,2026-12-27
+Assets/PortSemblant/Personajes/Mundo4/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX; 17 habitantes con Cabeza y ApoyoMascara),sí (código),Obra del proyecto,Rehechos tras crítica de siluetas,2026-12-27
+Assets/PortSemblant/Personajes/Mundo4/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo4.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/Mundo4/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo4.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Personajes/GestosMundo4.cs,Néstor De León con Antigravity,C# (poses del cartel Estatua y 17 gestos propios),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirPersonajesMundo4.cs,Néstor De León con Antigravity,C# y Unity Editor (prefabs y MontarMundo4 por idPersona),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/blender/personajes/mundo5/*.py,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python; cuerpos poses siluetas y láminas del Mundo 5),sí (código),Obra del proyecto,Tres iteraciones de crítica a ciegas sobre siluetas y verificación de ApoyoMascara,2026-12-27
+Assets/PortSemblant/Personajes/Mundo5/*.fbx,Néstor De León con Antigravity,Blender 4.2.7 LTS (Python a FBX; 10 habitantes con Cabeza y ApoyoMascara sin máscara modelada),sí (código),Obra del proyecto,Rehechos tras crítica de siluetas,2026-12-27
+Assets/PortSemblant/Personajes/Mundo5/*.prefab,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo5.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Personajes/Mundo5/Materiales/*.mat,Néstor De León con Antigravity,Script de editor de Unity (ConstruirPersonajesMundo5.cs),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Personajes/GestosMundo5.cs,Néstor De León con Antigravity,C# (pose del cartel Fachada y 10 gestos propios),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirPersonajesMundo5.cs,Néstor De León con Antigravity,C# y Unity Editor (prefabs MontarMundo5 y traslado de máscaras a ApoyoMascara),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Texturas/IconoPortSemblant.png,Néstor De León Llanos con Antigravity,Script de editor de Unity (ConstruirIcono.cs; icono por procedimiento a partir de la figura de círculo abierto),sí (código),Obra del proyecto,Revisión visual del trazo y proporción,2026-12-27
+Assets/PortSemblant/Editor/ConstruirIcono.cs,Néstor De León Llanos con Antigravity,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasCierre.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasPrimeraPartida.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasDiseno30gDatos.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasDiseno30gJuego.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/AislamientoDePruebasEditor.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/AislamientoDePruebasJuego.cs,Néstor De León Llanos con Antigravity,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Musica/*.ogg,Néstor De León Llanos con Claude,Lyria en Gemini (descripciones escritas con Claude) y ffmpeg en Tools/musica/preparar.py,sí (música),Generado con Gemini; revisar las condiciones de uso antes de distribuir,Recorte y sonoridad por script,2026-12-27
+Tools/musica/preparar.py,Néstor De León Llanos con Claude,Python (numpy) y ffmpeg,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/sonido/caja_de_catalogo.py,Néstor De León Llanos con Claude,Python (numpy; melodía y síntesis por código),sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Runtime/Sonido/MusicaDeLaCiudad.cs,Néstor De León Llanos con Claude,C# y Unity 6.3,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Editor/ConstruirMusica.cs,Néstor De León Llanos con Claude,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Editor/PruebasMusica.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Estudios/sonido/comparacion/*,Néstor De León Llanos con Claude,Lyria en Gemini (descripciones escritas con Claude) y ffmpeg,sí (música),Generado con Gemini; revisar las condiciones de uso antes de distribuir,Sonoridad y recorte por script; estudio fuera del juego,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMusicaJuego.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Pruebas/Juego/PruebasMenusYGuia.cs,Néstor De León Llanos con Claude,C# y NUnit,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Texturas/Laminas/*,Néstor De León Llanos con Claude,Python y Pillow (Tools/laminas/laminas.py) con Lato,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Materiales/Laminas/*,Néstor De León Llanos con Claude,C# y Unity Editor,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Tools/laminas/*,Néstor De León Llanos con Claude,Python con numpy y Pillow,sí (código),Obra del proyecto,Ninguno,2026-12-27
+Assets/PortSemblant/Resources/Ayuda/*,Néstor De León Llanos con Claude,Capturas del propio juego recortadas con Pillow,sí (código),Obra del proyecto,Recorte de capturas,2026-12-27

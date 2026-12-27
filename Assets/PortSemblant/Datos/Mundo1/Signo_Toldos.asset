@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Toldos
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: toldos
+  familia: toldo-mercado
+  rasgo: Da sombra propia al corredor
+  verbo: 0
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 0
+  requiereCosa: 0
+  tecnica: 0
+  frecuenciaMelodia: 466.16
+  elementos:
+  - id: toldo-vecino
+    tipo: 0
+    familia: toldo-mercado
+    rasgo: Repite el reclamo de los vecinos
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: lona-de-sombra
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-tiende-toldo
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: toldos
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: lona-de-sombra
+    idPersona: quien-tiende-toldo
+    idPaleta: toldos
+    idVarianteVisual: toldos
+    ladoApartarse: 0
+    alcanceZona: 4.2
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.8, g: 0.34, b: 0.38, a: 1}
+    - {r: 0.92, g: 0.7, b: 0.26, a: 1}
+    - {r: 0.34, g: 0.58, b: 0.44, a: 1}
+    - {r: 0.92, g: 0.85, b: 0.72, a: 1}
+    pigmentoFigura: {r: 0.8, g: 0.34, b: 0.38, a: 1}
+  formas:
+  - id: franjas
+    icono: franjas
+  - id: vela
+    icono: vela
+  vecinosDistinguibles:
+  - toldo-vecino
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

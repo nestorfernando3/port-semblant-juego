@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_comparsa-improvisa
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: comparsa-improvisa
+  ordenMundo: 5
+  piezas:
+  - {fileID: 8300000, guid: 196246689cb4445b28e258134bb67af4, type: 3}
+  - {fileID: 8300000, guid: 3d7c233a2f4754f0d958e13a7b749934, type: 3}
+  - {fileID: 8300000, guid: 73934c265163041b38f333dfe16bfc4d, type: 3}
+  - {fileID: 8300000, guid: 150b4f7cb241c414cbe5bf760e185070, type: 3}
+  - {fileID: 8300000, guid: d467f54b235b54a76921da9e9e2fcd1b, type: 3}
+  - {fileID: 8300000, guid: 250a86c6005bf4dff84b176ded7f4b57, type: 3}
+  - {fileID: 8300000, guid: 487aca90d8d054a00a7717ad74545ad9, type: 3}
+  - {fileID: 8300000, guid: eb087f8403497401cb3f87d04f922a04, type: 3}
+  - {fileID: 8300000, guid: 833f56e97d0dc4b60b21d19490de7b97, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 504
+  volumenBase: 0.68
+  esperaMinima: 0.3
+  esperaMaxima: 1.52
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 1

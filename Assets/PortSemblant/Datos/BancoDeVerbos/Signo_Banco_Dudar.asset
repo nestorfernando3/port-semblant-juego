@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Banco_Dudar
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: banco-dudar
+  familia: 
+  rasgo: 
+  verbo: 4
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 1
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 4
+  frecuenciaMelodia: 523.25
+  elementos:
+  - id: cosa-dudar
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-dudar-izq
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: dudar-izq
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-dudar-der
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: dudar-der
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: cosa-dudar
+    idPersona: persona-dudar-izq
+    idPaleta: dudar-izq
+    idVarianteVisual: persona-dudar-izq
+    ladoApartarse: -1
+    alcanceZona: 4.5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.84, g: 0.55, b: 0.18, a: 1}
+    - {r: 0.12, g: 0.34, b: 0.42, a: 1}
+    - {r: 0.72, g: 0.44, b: 0.47, a: 1}
+    - {r: 0.68, g: 0.56, b: 0.42, a: 1}
+    pigmentoFigura: {r: 0.84, g: 0.55, b: 0.18, a: 1}
+  - idCosa: cosa-dudar
+    idPersona: persona-dudar-der
+    idPaleta: dudar-der
+    idVarianteVisual: persona-dudar-der
+    ladoApartarse: 1
+    alcanceZona: 4.5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.78, g: 0.16, b: 0.16, a: 1}
+    - {r: 0.1, g: 0.6, b: 0.62, a: 1}
+    - {r: 0.95, g: 0.91, b: 0.82, a: 1}
+    - {r: 0.74, g: 0.44, b: 0.36, a: 1}
+    pigmentoFigura: {r: 0.78, g: 0.16, b: 0.16, a: 1}
+  formas:
+  - id: casa-abierta
+    icono: casa-abierta
+  - id: hilo-abierto
+    icono: hilo-abierto
+  vecinosDistinguibles: []
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

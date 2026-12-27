@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_RelecturaToldo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: relectura-toldo
+  familia: toldo-mercado
+  rasgo: Toldo cosido y articulado del mercado
+  verbo: 2
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 2
+  frecuenciaMelodia: 587.33
+  elementos:
+  - id: toldo-adorno-pasaje
+    tipo: 0
+    familia: toldo-mercado
+    rasgo: "Cenefa fija de cat\xE1logo sin sombra real"
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-costura-lona
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-brazo-hierro
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-cose-toldo
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: relectura-toldo
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: 
+    idPersona: quien-cose-toldo
+    idPaleta: relectura-toldo
+    idVarianteVisual: quien-cose-toldo
+    ladoApartarse: 0
+    alcanceZona: 4.5
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.94, g: 0.24, b: 0.18, a: 1}
+    - {r: 0.12, g: 0.44, b: 0.9, a: 1}
+    - {r: 0.98, g: 0.78, b: 0.16, a: 1}
+    - {r: 0.98, g: 0.94, b: 0.84, a: 1}
+    pigmentoFigura: {r: 0.94, g: 0.24, b: 0.18, a: 1}
+  formas:
+  - id: franjas
+    icono: franjas
+  - id: vela
+    icono: vela
+  - id: telon
+    icono: telon
+  vecinosDistinguibles:
+  - toldo-adorno-pasaje
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas:
+  - parte-costura-lona
+  - parte-brazo-hierro
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

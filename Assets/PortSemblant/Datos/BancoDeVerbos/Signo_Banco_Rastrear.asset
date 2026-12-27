@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Banco_Rastrear
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: banco-rastrear
+  familia: 
+  rasgo: 
+  verbo: 1
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 1
+  requiereCosa: 0
+  tecnica: 1
+  frecuenciaMelodia: 523.25
+  elementos:
+  - id: huella-1
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-2
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-3
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: cosa-rastro
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-rastro-a
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: rastro-a
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: persona-rastro-b
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: rastro-b
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: cosa-rastro
+    idPersona: persona-rastro-a
+    idPaleta: rastro-a
+    idVarianteVisual: persona-rastro-a
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.68, g: 0.26, b: 0.18, a: 1}
+    - {r: 0.24, g: 0.46, b: 0.25, a: 1}
+    - {r: 0.44, g: 0.62, b: 0.24, a: 1}
+    - {r: 0.8, g: 0.66, b: 0.52, a: 1}
+    pigmentoFigura: {r: 0.68, g: 0.26, b: 0.18, a: 1}
+  - idCosa: cosa-rastro
+    idPersona: persona-rastro-b
+    idPaleta: rastro-b
+    idVarianteVisual: persona-rastro-b
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.16, g: 0.24, b: 0.52, a: 1}
+    - {r: 0.68, g: 0.31, b: 0.16, a: 1}
+    - {r: 0.86, g: 0.81, b: 0.7, a: 1}
+    - {r: 0.48, g: 0.54, b: 0.64, a: 1}
+    pigmentoFigura: {r: 0.16, g: 0.24, b: 0.52, a: 1}
+  formas:
+  - id: huella
+    icono: huella
+  - id: saco
+    icono: saco
+  vecinosDistinguibles: []
+  ordenHuellas:
+  - huella-1
+  - huella-2
+  - huella-3
+  idCosaDelRastro: cosa-rastro
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

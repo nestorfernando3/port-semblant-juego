@@ -1,0 +1,924 @@
+{
+  "mundos": {
+    "2": {
+      "simulacros": [
+        "simulacro_m2_a_vitrina",
+        "simulacro_m2_b_altavoz",
+        "simulacro_m2_c_espejo"
+      ],
+      "ambientes_y_pasos": [
+        "ambiente_almacenes",
+        "paso_sal_01",
+        "paso_sal_02",
+        "paso_sal_03",
+        "paso_sal_04"
+      ],
+      "personas": {
+        "quien-cultiva": [
+          {
+            "clip": "vivo_cultiva_granos_caen_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_cultiva_granos_caen_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_cultiva_granos_caen_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_cultiva_granos_caen_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_cultiva_granos_remueven_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_cultiva_granos_remueven_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_cultiva_granos_remueven_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_cultiva_granos_remueven_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_cultiva_hojas_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_cultiva_hojas_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_cultiva_hojas_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_cultiva_hojas_04",
+            "familia": 2
+          }
+        ],
+        "quien-carga": [
+          {
+            "clip": "vivo_carga_cuerda_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carga_cuerda_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carga_cuerda_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carga_cuerda_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carga_bascula_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carga_bascula_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carga_bascula_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carga_bascula_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carga_madera_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_carga_madera_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_carga_madera_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_carga_madera_04",
+            "familia": 2
+          }
+        ],
+        "quien-repinta": [
+          {
+            "clip": "vivo_repinta_brocha_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_repinta_brocha_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_repinta_brocha_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_repinta_pintura_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_repinta_pintura_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_repinta_pintura_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_repinta_sal_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_repinta_sal_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_repinta_sal_03",
+            "familia": 2
+          }
+        ],
+        "quien-estiba-cajas": [
+          {
+            "clip": "vivo_estiba_madera_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_estiba_madera_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_estiba_madera_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_estiba_clavo_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_estiba_clavo_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_estiba_clavo_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_estiba_cabo_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_estiba_cabo_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_estiba_cabo_03",
+            "familia": 2
+          }
+        ],
+        "quien-cuida-frigorifico": [
+          {
+            "clip": "vivo_frigorifico_crujido_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_frigorifico_crujido_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_frigorifico_crujido_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_frigorifico_gota_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_frigorifico_gota_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_frigorifico_gota_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_frigorifico_escarcha_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_frigorifico_escarcha_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_frigorifico_escarcha_03",
+            "familia": 2
+          }
+        ]
+      }
+    },
+    "3": {
+      "simulacros": [
+        "simulacro_m3_a_vitrina",
+        "simulacro_m3_b_altavoz",
+        "simulacro_m3_c_espejo"
+      ],
+      "ambientes_y_pasos": [
+        "ambiente_pasaje",
+        "paso_baldosa_01",
+        "paso_baldosa_02",
+        "paso_baldosa_03",
+        "paso_baldosa_04"
+      ],
+      "personas": {
+        "la-vendedora": [
+          {
+            "clip": "vivo_vendedora_pasos_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_vendedora_pasos_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_vendedora_pasos_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_vendedora_pasos_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_vendedora_tela_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_vendedora_tela_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_vendedora_tela_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_vendedora_tela_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_vendedora_papel_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_vendedora_papel_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_vendedora_papel_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_vendedora_papel_04",
+            "familia": 2
+          }
+        ],
+        "taller-telon": [
+          {
+            "clip": "vivo_taller_obturador_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taller_obturador_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taller_obturador_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taller_obturador_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taller_telon_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taller_telon_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taller_telon_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taller_telon_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taller_lamina_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_taller_lamina_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_taller_lamina_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_taller_lamina_04",
+            "familia": 2
+          }
+        ],
+        "quien-limpia-cristal": [
+          {
+            "clip": "vivo_escaparate_frotado_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_escaparate_frotado_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_escaparate_frotado_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_escaparate_chirrido_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_escaparate_chirrido_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_escaparate_chirrido_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_escaparate_cristal_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_escaparate_cristal_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_escaparate_cristal_03",
+            "familia": 2
+          }
+        ],
+        "quien-lava-tazas": [
+          {
+            "clip": "vivo_taza_loza_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taza_loza_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taza_loza_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_taza_agua_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taza_agua_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taza_agua_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_taza_escurrido_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_taza_escurrido_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_taza_escurrido_03",
+            "familia": 2
+          }
+        ],
+        "quien-cose-toldo": [
+          {
+            "clip": "vivo_toldo_tela_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_toldo_tela_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_toldo_tela_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_toldo_aguja_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_toldo_aguja_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_toldo_aguja_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_toldo_hilo_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_toldo_hilo_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_toldo_hilo_03",
+            "familia": 2
+          }
+        ]
+      }
+    },
+    "4": {
+      "simulacros": [
+        "simulacro_m4_a_vitrina",
+        "simulacro_m4_b_altavoz",
+        "simulacro_m4_c_espejo"
+      ],
+      "ambientes_y_pasos": [
+        "ambiente_ciudad_alta",
+        "paso_escalera_01",
+        "paso_escalera_02",
+        "paso_escalera_03",
+        "paso_escalera_04"
+      ],
+      "personas": {
+        "quien-cuida-biblioteca": [
+          {
+            "clip": "vivo_biblioteca_paginas_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_biblioteca_paginas_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_biblioteca_paginas_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_biblioteca_paginas_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_biblioteca_pluma_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_biblioteca_pluma_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_biblioteca_pluma_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_biblioteca_pluma_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_biblioteca_eco_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_biblioteca_eco_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_biblioteca_eco_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_biblioteca_eco_04",
+            "familia": 2
+          }
+        ],
+        "quien-canta-plaza": [
+          {
+            "clip": "vivo_plaza_voz_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_plaza_voz_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_plaza_voz_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_plaza_voz_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_plaza_palma_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_plaza_palma_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_plaza_palma_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_plaza_palma_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_plaza_tiza_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_plaza_tiza_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_plaza_tiza_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_plaza_tiza_04",
+            "familia": 2
+          }
+        ],
+        "quien-usa-banco": [
+          {
+            "clip": "vivo_banco_asiento_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_banco_asiento_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_banco_asiento_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_banco_respaldo_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_banco_respaldo_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_banco_respaldo_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_banco_roce_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_banco_roce_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_banco_roce_03",
+            "familia": 2
+          }
+        ],
+        "quien-mantiene-grua": [
+          {
+            "clip": "vivo_grua_enfriamiento_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_grua_enfriamiento_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_grua_enfriamiento_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_grua_cable_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_grua_cable_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_grua_cable_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_grua_polea_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_grua_polea_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_grua_polea_03",
+            "familia": 2
+          }
+        ],
+        "quien-anota-caja": [
+          {
+            "clip": "vivo_caja_lapiz_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_caja_lapiz_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_caja_lapiz_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_caja_etiqueta_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_caja_etiqueta_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_caja_etiqueta_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_caja_madera_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_caja_madera_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_caja_madera_03",
+            "familia": 2
+          }
+        ]
+      }
+    },
+    "5": {
+      "simulacros": [
+        "simulacro_m5_a_vitrina",
+        "simulacro_m5_b_altavoz",
+        "simulacro_m5_c_espejo"
+      ],
+      "ambientes_y_pasos": [
+        "ambiente_barrio_viejo",
+        "paso_tierra_01",
+        "paso_tierra_02",
+        "paso_tierra_03",
+        "paso_tierra_04"
+      ],
+      "personas": {
+        "quienes-habitan": [
+          {
+            "clip": "vivo_habitan_patio_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_habitan_patio_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_habitan_patio_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_habitan_agua_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_habitan_agua_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_habitan_agua_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_habitan_puerta_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_habitan_puerta_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_habitan_puerta_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_habitan_mesa_01",
+            "familia": 3
+          },
+          {
+            "clip": "vivo_habitan_mesa_02",
+            "familia": 3
+          },
+          {
+            "clip": "vivo_habitan_mesa_03",
+            "familia": 3
+          }
+        ],
+        "fiesta-calle": [
+          {
+            "clip": "vivo_fiesta_pasos_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fiesta_pasos_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fiesta_pasos_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fiesta_pasos_04",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fiesta_cintas_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fiesta_cintas_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fiesta_cintas_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fiesta_cintas_04",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fiesta_papel_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_fiesta_papel_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_fiesta_papel_03",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_fiesta_papel_04",
+            "familia": 2
+          }
+        ],
+        "vecina-fachada": [
+          {
+            "clip": "vivo_fachada_cal_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fachada_cal_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fachada_cal_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_fachada_brocha_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fachada_brocha_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fachada_brocha_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_fachada_muro_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_fachada_muro_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_fachada_muro_03",
+            "familia": 2
+          }
+        ],
+        "comparsa-improvisa": [
+          {
+            "clip": "vivo_carnaval_pies_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carnaval_pies_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carnaval_pies_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_carnaval_tela_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carnaval_tela_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carnaval_tela_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_carnaval_roce_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_carnaval_roce_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_carnaval_roce_03",
+            "familia": 2
+          }
+        ],
+        "vendedora-barrio": [
+          {
+            "clip": "vivo_postal_papel_01",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_postal_papel_02",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_postal_papel_03",
+            "familia": 0
+          },
+          {
+            "clip": "vivo_postal_voz_01",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_postal_voz_02",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_postal_voz_03",
+            "familia": 1
+          },
+          {
+            "clip": "vivo_postal_mesa_01",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_postal_mesa_02",
+            "familia": 2
+          },
+          {
+            "clip": "vivo_postal_mesa_03",
+            "familia": 2
+          }
+        ]
+      }
+    }
+  }
+}

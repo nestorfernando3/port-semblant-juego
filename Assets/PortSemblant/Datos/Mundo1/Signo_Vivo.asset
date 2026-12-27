@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Vivo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: vivo
+  familia: letrero-impreso-de-pescado
+  rasgo: Trae el pescado vivo
+  verbo: 0
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 0
+  requiereCosa: 0
+  tecnica: 0
+  frecuenciaMelodia: 587.33
+  elementos:
+  - id: pescado-vivo
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-lo-trae-vivo
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: vivo
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: pescado-vivo
+    idPersona: quien-lo-trae-vivo
+    idPaleta: vivo
+    idVarianteVisual: vivo
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.1, g: 0.48, b: 0.52, a: 1}
+    - {r: 0.22, g: 0.68, b: 0.46, a: 1}
+    - {r: 0.88, g: 0.62, b: 0.18, a: 1}
+    - {r: 0.62, g: 0.8, b: 0.78, a: 1}
+    pigmentoFigura: {r: 0.1, g: 0.48, b: 0.52, a: 1}
+  formas:
+  - id: cola
+    icono: cola
+  - id: pescado-en-agua
+    icono: pescado-en-agua
+  vecinosDistinguibles:
+  - seco
+  - frito
+  - hielo
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

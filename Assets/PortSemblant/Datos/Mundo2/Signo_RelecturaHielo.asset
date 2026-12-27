@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_RelecturaHielo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: relectura-hielo
+  familia: letrero-de-hielo
+  rasgo: "Rastro de salmuera hasta el almac\xE9n frigor\xEDfico"
+  verbo: 1
+  verbosAdicionales: 00000000
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 1
+  requiereCosa: 1
+  tecnica: 1
+  frecuenciaMelodia: 659.25
+  elementos:
+  - id: hielo-del-mercado
+    tipo: 0
+    familia: letrero-de-hielo
+    rasgo: Letrero del hielo en el Mercado de Hierro
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: mundo-1
+    idSignoOrigen: hielo
+  - id: huella-frio-1
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-frio-2
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-frio-3
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: camara-frigorifica
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-cuida-frigorifico
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: frigorifico
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: camara-frigorifica
+    idPersona: quien-cuida-frigorifico
+    idPaleta: frigorifico
+    idVarianteVisual: quien-cuida-frigorifico
+    ladoApartarse: 0
+    alcanceZona: 4.6
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.42, g: 0.72, b: 0.82, a: 1}
+    - {r: 0.24, g: 0.42, b: 0.64, a: 1}
+    - {r: 0.16, g: 0.34, b: 0.62, a: 1}
+    - {r: 0.84, g: 0.9, b: 0.94, a: 1}
+    pigmentoFigura: {r: 0.42, g: 0.72, b: 0.82, a: 1}
+  formas:
+  - id: hielo-frigorifico
+    icono: bloque
+  - id: hielo-rastro
+    icono: hielo-partido
+  vecinosDistinguibles:
+  - hielo-del-mercado
+  ordenHuellas:
+  - huella-frio-1
+  - huella-frio-2
+  - huella-frio-3
+  idCosaDelRastro: camara-frigorifica
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

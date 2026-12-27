@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-usa-banco
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-usa-banco
+  ordenMundo: 4
+  piezas:
+  - {fileID: 8300000, guid: 2f5951fa7a9d046309c6f61747eb1fdb, type: 3}
+  - {fileID: 8300000, guid: 48f95db3f6a634a00b5563e784d606d3, type: 3}
+  - {fileID: 8300000, guid: 2b3e97662d234438aba62cb8f87a2bd9, type: 3}
+  - {fileID: 8300000, guid: daa12aa3562f04d119f5c6a855afdb68, type: 3}
+  - {fileID: 8300000, guid: 9f0193e0b36da4f4985fe75b5a16bf59, type: 3}
+  - {fileID: 8300000, guid: 1097eccecf28643fe85e18fc11a696c7, type: 3}
+  - {fileID: 8300000, guid: 3a67dbb741dc24585bdc05322dc21122, type: 3}
+  - {fileID: 8300000, guid: a2537937d8f4c444cbeabbbdd987e58e, type: 3}
+  - {fileID: 8300000, guid: 30b52ed58cbf3410183a7a3928f1b754, type: 3}
+  familias: 000000000000000000000000010000000100000001000000020000000200000002000000
+  semillaPorDefecto: 403
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

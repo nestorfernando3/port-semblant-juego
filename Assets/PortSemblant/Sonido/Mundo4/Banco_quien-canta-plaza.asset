@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9dc21bf6e2a8e4f9282311e8b7011ab7, type: 3}
+  m_Name: Banco_quien-canta-plaza
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Sonido.BancoSonidoVivo
+  idPersona: quien-canta-plaza
+  ordenMundo: 4
+  piezas:
+  - {fileID: 8300000, guid: 7cfbbc0ff154b4db5be57b1b2d2990d7, type: 3}
+  - {fileID: 8300000, guid: 0f5989f84da7c44f0b50fe4bbe9cda85, type: 3}
+  - {fileID: 8300000, guid: 226c30f0055df48f386fa47b1bc2a391, type: 3}
+  - {fileID: 8300000, guid: fdd01060b138c4a768b374a541b1f635, type: 3}
+  - {fileID: 8300000, guid: ed9c7e1e9389d49c2b69177ee01f5cb0, type: 3}
+  - {fileID: 8300000, guid: d2d884a00583c4a7196ed5b5de170322, type: 3}
+  - {fileID: 8300000, guid: e2950bb94285c4b4bb063767ef682ddb, type: 3}
+  - {fileID: 8300000, guid: 6de0bee70534c4e20bea6ffb849e3211, type: 3}
+  - {fileID: 8300000, guid: 8d35c10f28e954b48842564f4f20bc7a, type: 3}
+  - {fileID: 8300000, guid: 030ffa25f89124d268c68457bfa368c2, type: 3}
+  - {fileID: 8300000, guid: d932ffc6a7746487e8fa436d0d19c645, type: 3}
+  - {fileID: 8300000, guid: 98e39bcb48d454679a81fb6d2612be4a, type: 3}
+  familias: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  semillaPorDefecto: 402
+  volumenBase: 0.68
+  esperaMinima: 0.45
+  esperaMaxima: 1.55
+  alturaMinima: 0.88
+  alturaMaxima: 1.14
+  intensidadMinima: 0.52
+  intensidadMaxima: 1
+  sinPulsoRegular: 0

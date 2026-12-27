@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_TazaExotique
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: taza-exotique
+  familia: rotulo-cafe
+  rasgo: "Caf\xE9 de saco y loza lavada, no adjetivo eterno"
+  verbo: 2
+  verbosAdicionales: 01000000
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 1
+  permiteRelectura: 1
+  requiereCosa: 1
+  tecnica: 2
+  frecuenciaMelodia: 493.88
+  elementos:
+  - id: huella-grano
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: huella-molino
+    tipo: 3
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: saco-cafe-almacenes
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: mundo-2
+    idSignoOrigen: clave-saco-cafe
+  - id: parte-lavado
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: parte-rotulista
+    tipo: 4
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-lava-tazas
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: taza-cafe
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: saco-cafe-almacenes
+    idPersona: quien-lava-tazas
+    idPaleta: taza-cafe
+    idVarianteVisual: quien-lava-tazas
+    ladoApartarse: 0
+    alcanceZona: 4.6
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.84, g: 0.24, b: 0.1, a: 1}
+    - {r: 0.06, g: 0.72, b: 0.74, a: 1}
+    - {r: 0.98, g: 0.72, b: 0.14, a: 1}
+    - {r: 0.98, g: 0.92, b: 0.76, a: 1}
+    pigmentoFigura: {r: 0.84, g: 0.24, b: 0.1, a: 1}
+  formas:
+  - id: saco
+    icono: saco
+  - id: marco-ampliado
+    icono: marco-ampliado
+  vecinosDistinguibles: []
+  ordenHuellas:
+  - huella-grano
+  - huella-molino
+  idCosaDelRastro: saco-cafe-almacenes
+  partesOmitidas:
+  - parte-lavado
+  - parte-rotulista
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3

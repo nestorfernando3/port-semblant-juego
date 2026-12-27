@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c5b46c10be1c475bb968f9044f99181, type: 3}
+  m_Name: Grisalla_Aguada
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.EstiloGrisalla
+  pigmento: {fileID: 2800000, guid: 7f2d05719bad24dd18803fbb0aa5247d, type: 3}
+  oleo: {fileID: 2800000, guid: d96d52d7c1b1f49719ff85b681891a6f, type: 3}
+  umbralSombra: 0.13
+  umbralLuz: 0.55
+  suavidad: 0.05
+  irregularidad: 0.26
+  tonoSombra: 0.42
+  tonoMedio: 0.8
+  charco: 0.2
+  quiebreSombra: 0.28
+  mancha: 0.34
+  trazo: 0.06
+  grano: 0.26
+  seco: 0
+  escalaPincel: 0.16
+  escalaGrano: 0.75
+  variacionPorObjeto: 0.08
+  grosor: 1.5
+  desvio: 3.2
+  desfase: 0
+  rotura: 0.4
+  opacidad: 0.92
+  redibujos: 4
+  papel: {r: 0.95, g: 0.94, b: 0.915, a: 1}
+  tinta: {r: 0.05, g: 0.05, b: 0.065, a: 1}
+  niebla: 0.84

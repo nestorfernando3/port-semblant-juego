@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64ff5b3fd5634a338a46fb244e7601a, type: 3}
+  m_Name: Signo_Hielo
+  m_EditorClassIdentifier: PortSemblant.Runtime::PortSemblant.Datos.DatosDeSigno
+  idSigno: hielo
+  familia: letrero-impreso-de-pescado
+  rasgo: Solo vende hielo
+  verbo: 0
+  verbosAdicionales: 
+  esUmbral: 0
+  esSignoClave: 0
+  esDesarrollo: 0
+  permiteRelectura: 0
+  requiereCosa: 0
+  tecnica: 0
+  frecuenciaMelodia: 659.25
+  elementos:
+  - id: hielo-en-bloque
+    tipo: 1
+    familia: 
+    rasgo: 
+    idPaleta: 
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  - id: quien-vende-hielo
+    tipo: 2
+    familia: 
+    rasgo: 
+    idPaleta: hielo
+    textoNombre: 
+    idMundoOrigen: 
+    idSignoOrigen: 
+  usos:
+  - idCosa: hielo-en-bloque
+    idPersona: quien-vende-hielo
+    idPaleta: hielo
+    idVarianteVisual: hielo
+    ladoApartarse: 0
+    alcanceZona: 4.4
+    duracionZona: 9
+    secadoZona: 5
+    paleta:
+    - {r: 0.26, g: 0.52, b: 0.78, a: 1}
+    - {r: 0.54, g: 0.78, b: 0.86, a: 1}
+    - {r: 0.2, g: 0.34, b: 0.58, a: 1}
+    - {r: 0.82, g: 0.9, b: 0.94, a: 1}
+    pigmentoFigura: {r: 0.26, g: 0.52, b: 0.78, a: 1}
+  formas:
+  - id: bloque
+    icono: bloque
+  - id: hielo-partido
+    icono: hielo-partido
+  vecinosDistinguibles:
+  - seco
+  - vivo
+  - frito
+  ordenHuellas: []
+  idCosaDelRastro: 
+  partesOmitidas: []
+  minimoPartes: 2
+  nombresEnDisputa: []
+  respaldos: []
+  minimoNombresRespaldados: 2
+  distanciaApartarse: 3
