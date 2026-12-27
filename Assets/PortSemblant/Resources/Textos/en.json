@@ -89,7 +89,7 @@
     { "clave": "controles.mover_derecha", "valor": "Right" },
     { "clave": "controles.encuadrar", "valor": "Frame" },
     { "clave": "controles.trazar", "valor": "Draw" },
-    { "clave": "controles.cancelar_trazo", "valor": "Cancel line" },
+    { "clave": "controles.cancelar_trazo", "valor": "Undo line" },
     { "clave": "controles.salir_cuadro", "valor": "Leave frame" },
     { "clave": "controles.pausa", "valor": "Pause" },
 
@@ -124,7 +124,7 @@
     { "clave": "creditos.autor", "valor": "Néstor De León Llanos" },
     { "clave": "creditos.sec_dibujo", "valor": "Original artwork" },
     { "clave": "creditos.dibujo", "valor": "Krita and Rebelle (no AI)" },
-    { "clave": "creditos.sec_herramientas", "valor": "Engine, modeling, sound and typography" },
+    { "clave": "creditos.sec_herramientas", "valor": "Engine, modelling, sound and typography" },
     { "clave": "creditos.herramientas", "valor": "Unity 6.3 (URP), C#, uGUI, NUnit, HLSL, Blender 4.2.7 LTS, Python (numpy, scipy, matplotlib, Pillow) and Lato (SIL OFL 1.1, Łukasz Dziedzic / tyPoland)." },
     { "clave": "creditos.sec_ia", "valor": "Artificial intelligence disclosure" },
     { "clave": "creditos.ia_codigo", "valor": "Antigravity (Gemini), Claude and Codex: code, shaders, scenes, scripted characters and models, procedural sound and tests." },
@@ -134,7 +134,7 @@
 
     { "clave": "opciones.guia", "valor": "Guide" },
     { "clave": "ayuda.titulo", "valor": "How to play" },
-    { "clave": "ayuda.paso.1", "valor": "Walk through the grey city. Anything printed in red and mustard is a simulacrum made by Le Catalogue." },
+    { "clave": "ayuda.paso.1", "valor": "Walk through the grey city. Anything printed in red and mustard is a simulacrum from Le Catalogue." },
     { "clave": "ayuda.paso.2", "valor": "Go up to a printed sign and step into its frame to look at it closely." },
     { "clave": "ayuda.paso.3", "valor": "Draw a line joining the sign, the thing it names and the person who uses it. Then choose a drawing." },
     { "clave": "ayuda.paso.4", "valor": "Walk out of the frame. If the line is true, colour returns. If something is missing, the catalogue swallows it and you can try again." },
